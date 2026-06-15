@@ -1,0 +1,104 @@
+/* ============================================================
+   Design tokens — the single source of truth for the visual
+   system. Every color, space, radius, shadow, type size and
+   motion value used by the components references a variable
+   defined here. Components never use raw "random" values.
+   ============================================================ */
+
+:root {
+  /* ---- Surfaces ---- */
+  --void: #06070d;
+  --bg: #0a0c16;
+  --bg-raised: #0e1120;
+  --surface: #141826;
+  --surface-2: #1a2032;
+
+  /* ---- Lines / borders ---- */
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.16);
+
+  /* ---- Text ---- */
+  --text: #f2efe6;
+  --text-soft: #c7ccdb;
+  --text-mute: #8b91a7;
+
+  /* ---- Signature accent: warm gold (light through the door) ---- */
+  --gold: #f0b978;
+  --gold-bright: #f8d3a0;
+  --gold-deep: #d4924f;
+  --gold-veil: rgba(240, 185, 120, 0.14);
+
+  /* ---- Aurora secondary: cool periwinkle ---- */
+  --peri: #93a6ff;
+  --peri-bright: #b9c4ff;
+  --peri-veil: rgba(147, 166, 255, 0.13);
+
+  /* ---- Tertiary signal: mint (progress only, used sparingly) ---- */
+  --mint: #74e0c2;
+
+  /* ---- Semantic ---- */
+  --on-gold: #1b1206; /* text colour on a gold surface */
+  --focus: #b9c4ff;
+
+  /* ---- Typography ---- */
+  --font-display: 'Fraunces', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Hanken Grotesk', system-ui, -apple-system, sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, 'SFMono-Regular', monospace;
+
+  --fs-display: clamp(2.75rem, 1.55rem + 5.7vw, 5.5rem);
+  --fs-h1: clamp(2.1rem, 1.4rem + 3.2vw, 3.6rem);
+  --fs-h2: clamp(1.75rem, 1.3rem + 2.1vw, 2.7rem);
+  --fs-h3: clamp(1.2rem, 1.05rem + 0.7vw, 1.5rem);
+  --fs-lead: clamp(1.08rem, 1rem + 0.55vw, 1.3rem);
+  --fs-body: 1.0625rem;
+  --fs-small: 0.9375rem;
+  --fs-label: 0.76rem;
+
+  --lh-tight: 1.04;
+  --lh-snug: 1.18;
+  --lh-body: 1.65;
+
+  --tracking-label: 0.18em;
+  --tracking-tight: -0.02em;
+
+  /* ---- Spacing scale ---- */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-7: 3rem;
+  --space-8: 4rem;
+  --space-9: 6rem;
+  --space-10: 8rem;
+
+  /* ---- Layout ---- */
+  --maxw: 1180px;
+  --maxw-narrow: 760px;
+  --gutter: clamp(1.25rem, 0.4rem + 4vw, 4rem);
+  --section-y: clamp(4.5rem, 2rem + 9vw, 10rem);
+  --header-h: 72px;
+
+  /* ---- Radius ---- */
+  --r-sm: 0.5rem;
+  --r-md: 0.875rem;
+  --r-lg: 1.25rem;
+  --r-xl: 1.75rem;
+  --r-pill: 999px;
+
+  /* ---- Shadows / glows ---- */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-card: 0 24px 60px -28px rgba(0, 0, 0, 0.75), 0 2px 10px rgba(0, 0, 0, 0.35);
+  --shadow-float: 0 40px 90px -40px rgba(0, 0, 0, 0.85);
+  --glow-gold: 0 0 70px -12px rgba(240, 185, 120, 0.5);
+  --glow-peri: 0 0 90px -20px rgba(147, 166, 255, 0.45);
+
+  /* ---- Motion ---- */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --dur-fast: 180ms;
+  --dur: 320ms;
+  --dur-slow: 640ms;
+  --dur-portal: 22s;
+}

@@ -1,0 +1,45 @@
+.band {
+  position: relative;
+  background: linear-gradient(180deg, var(--bg-raised), var(--bg));
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr));
+  gap: clamp(1.2rem, 2.5vw, 2rem);
+}
+
+.point {
+  display: flex;
+  gap: var(--space-3);
+  align-items: flex-start;
+}
+.icon {
+  flex: none;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: var(--r-md);
+  background: var(--gold-veil);
+  border: 1px solid rgba(240, 185, 120, 0.22);
+  color: var(--gold-bright);
+}
+.check {
+  width: 16px;
+  height: 16px;
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--text);
+  margin-bottom: 0.2rem;
+}
+.desc {
+  font-size: var(--fs-small);
+  line-height: 1.5;
+  color: var(--text-soft);
+}

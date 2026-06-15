@@ -1,0 +1,65 @@
+.footer {
+  position: relative;
+  border-top: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.inner {
+  max-width: var(--maxw);
+  margin-inline: auto;
+  padding: var(--space-7) var(--gutter);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-5);
+  flex-wrap: wrap;
+}
+
+.brandRow {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+.mark {
+  width: 30px;
+  height: 30px;
+  color: var(--gold);
+  flex: none;
+}
+.name {
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  color: var(--text);
+}
+.note {
+  font-size: var(--fs-small);
+  color: var(--text-mute);
+}
+
+.meta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+}
+.top {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-soft);
+  transition: color var(--dur) var(--ease-out);
+}
+.top:hover {
+  color: var(--gold-bright);
+}
+.legal {
+  font-size: var(--fs-small);
+  color: var(--text-mute);
+}
+
+@media (max-width: 560px) {
+  .inner {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

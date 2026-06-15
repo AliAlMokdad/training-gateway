@@ -1,0 +1,56 @@
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: -2;
+  background: var(--bg);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+/* Aurora: the doorway light. A warm gold glow near top-centre, a cool
+   periwinkle offset, and a faint mint, drifting slowly. Transform-only
+   animation keeps it cheap on the GPU. */
+.aurora {
+  position: absolute;
+  inset: -25%;
+  background:
+    radial-gradient(38% 48% at 50% 6%, var(--gold-veil), transparent 72%),
+    radial-gradient(34% 44% at 74% 20%, var(--peri-veil), transparent 72%),
+    radial-gradient(30% 40% at 22% 32%, rgba(116, 224, 194, 0.06), transparent 72%);
+  animation: drift var(--dur-portal) var(--ease-in-out) infinite alternate;
+}
+
+/* Optional generated texture (static, blended once, no per-frame cost). */
+.texture {
+  position: absolute;
+  inset: 0;
+  background-image: url('/hero-atmosphere.jpg');
+  background-size: cover;
+  background-position: 50% 12%;
+  opacity: 0.2;
+  mix-blend-mode: screen;
+  -webkit-mask-image: radial-gradient(78% 62% at 50% 16%, #000 0%, transparent 78%);
+  mask-image: radial-gradient(78% 62% at 50% 16%, #000 0%, transparent 78%);
+}
+
+.grain {
+  position: absolute;
+  inset: 0;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='140' height='140'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+}
+
+.vignette {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(120% 90% at 50% 0%, transparent 55%, var(--void) 100%);
+}
+
+@keyframes drift {
+  from {
+    transform: translate3d(-1.5%, -1%, 0) scale(1.02);
+  }
+  to {
+    transform: translate3d(2%, 1.5%, 0) scale(1.08);
+  }
+}

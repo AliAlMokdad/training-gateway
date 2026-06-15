@@ -1,0 +1,31 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  height: 100%;
+  padding: var(--space-4);
+  transition:
+    transform var(--dur) var(--ease-out),
+    box-shadow var(--dur) var(--ease-out);
+}
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-card), var(--glow-peri);
+}
+
+.text {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 0 var(--space-2) var(--space-2);
+}
+.name {
+  font-family: var(--font-display);
+  font-size: 1.28rem;
+  color: var(--text);
+}
+.caption {
+  font-size: var(--fs-small);
+  line-height: 1.5;
+  color: var(--text-soft);
+}
